@@ -19,7 +19,7 @@ services:
       - database-net
   directus:
     image: directus/directus:latest
-    restart: unless_stopped
+    restart: unless-stopped
     depends_on:
       database:
         condition: service_started
